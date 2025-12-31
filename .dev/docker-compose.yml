@@ -1,0 +1,23 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: redis_rate_limiter
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --loglevel warning
+
+  # Interface visual para monitorar as chaves (Opcional, mas recomendado)
+  redis-insight:
+    image: redis/redisinsight:latest
+    container_name: redis_insight
+    restart: always
+    ports:
+      - "8001:8001"
+    depends_on:
+      - redis
+
+volumes:
+  redis_data:

@@ -20,14 +20,6 @@ var Module = fx.Module("server",
 	// fx.Invoke(func(*echo.Echo) {}),
 )
 
-func AsController(f any) any {
-	return fx.Annotate(
-		f,
-		fx.As(new(controller.Controller)),
-		fx.ResultTags(`group:"controllers"`),
-	)
-}
-
 func ProvideControllers() fx.Option {
 	controllers := []any{
 		controller.NewCarController,
@@ -59,11 +51,11 @@ func ProvideEcho(lc fx.Lifecycle) *echo.Echo {
 
 type registerRoutesParams struct {
 	fx.In
-	controllers []controller.Controller `group:"controllers"`
+	Controllers []controller.Controller `group:"controllers"`
 }
 
 func RegisterRoutes(e *echo.Echo, cfg *config.AppConfig, params registerRoutesParams) {
-	for _, c := range params.controllers {
+	for _, c := range params.Controllers {
 		c.RegisterRoutes(e.Group(cfg.API.Prefix))
 	}
 }
