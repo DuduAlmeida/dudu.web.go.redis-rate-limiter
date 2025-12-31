@@ -1,9 +1,9 @@
 package user
 
 type User struct {
-	ID       string `json:"id"`
-	Username string `json:"username"`
-	Password string `json:"password"`
+	ID       string
+	Username string
+	Password string
 }
 
 type UserList []User

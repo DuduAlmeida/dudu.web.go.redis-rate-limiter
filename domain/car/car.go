@@ -1,9 +1,9 @@
 package car
 
 type Car struct {
-	Modelo string `json:"modelo"`
-	Marca  string `json:"marca"`
-	Ano    int    `json:"ano"`
+	Modelo string
+	Marca  string
+	Ano    int
 }
 
 type CarList []Car
