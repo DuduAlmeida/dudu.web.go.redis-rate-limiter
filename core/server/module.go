@@ -3,8 +3,8 @@ package server
 import (
 	"context"
 
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/api/controller"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/core/config"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/api/controller"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/core/config"
 	"github.com/labstack/echo/v4"
 	"github.com/labstack/echo/v4/middleware"
 	"go.uber.org/fx"

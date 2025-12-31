@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	cacheEntity "github.com/DuduAlmeida/dudu.web.go.jwt-poc/driven/cache"
+	cacheEntity "github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/driven/cache"
 	"github.com/redis/go-redis/v9"
 )
 

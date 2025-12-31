@@ -1,4 +1,4 @@
-module github.com/DuduAlmeida/dudu.web.go.jwt-poc
+module github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter
 
 go 1.25.0
 

@@ -1,7 +1,7 @@
 package redis
 
 import (
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/core/config"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/core/config"
 	"github.com/redis/go-redis/v9"
 	"go.uber.org/fx"
 )

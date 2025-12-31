@@ -3,10 +3,10 @@ package controller
 import (
 	"net/http"
 
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/api/middlewares"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/application/services"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/core/config"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/mocks"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/api/middlewares"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/application/services"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/core/config"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/mocks"
 	"github.com/labstack/echo/v4"
 )
 

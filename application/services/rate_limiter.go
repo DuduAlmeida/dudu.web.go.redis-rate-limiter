@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/driven/cache"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/driven/cache"
 )
 
 type RateLimiterService struct {

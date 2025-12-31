@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/application/services"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/core/config"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/application/services"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/core/config"
 	"github.com/labstack/echo/v4"
 )
 

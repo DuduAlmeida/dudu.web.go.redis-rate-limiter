@@ -3,11 +3,11 @@ package main
 import (
 	"context"
 
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/application/services"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/core/config"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/core/server"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/infrastructure/cache"
-	"github.com/DuduAlmeida/dudu.web.go.jwt-poc/infrastructure/redis"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/application/services"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/core/config"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/core/server"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/infrastructure/cache"
+	"github.com/DuduAlmeida/dudu.web.go.redis-rate-limiter/infrastructure/redis"
 	"go.uber.org/fx"
 )
 
