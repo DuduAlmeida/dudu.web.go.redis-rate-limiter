@@ -19,7 +19,7 @@ func EndpointRateLimitMiddleware(endpointName string, rateLimiterService *servic
 				return echo.NewHTTPError(http.StatusInternalServerError, err.Error())
 			}
 			if !globalResult.Allowed {
-				return echo.NewHTTPError(http.StatusTooManyRequests, "global limit exceeded")
+				return echo.NewHTTPError(http.StatusTooManyRequests, "endpoint rate limit exceeded, try again in some seconds")
 			}
 
 			return next(c)

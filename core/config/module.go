@@ -21,8 +21,10 @@ func ProvideAppConfig() *AppConfig {
 			Prefix: "/api/v1",
 		},
 		RateLimiter: RateLimiterConfig{
-			EndpointLimit: 100,
+			GlobalLimit:   100,
+			EndpointLimit: 10,
 			UserLimit:     10,
+			IPLimit:       10,
 			Window:        time.Minute,
 		},
 	}

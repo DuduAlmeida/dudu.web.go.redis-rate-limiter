@@ -1,13 +1,13 @@
 # Variáveis
 BUILD_TARGET = main
 
-.PHONY: setup up down clean start test
+.PHONY: setup start down clean test
 
 # ==============================================================================
 # COMANDOS PRINCIPAIS
 # ==============================================================================
 
-up:
+setup:
 	@echo "=========================================="
 	@echo "1. Iniciando Redis (Docker Compose)"
 	@echo "=========================================="

@@ -11,8 +11,8 @@ import (
 )
 
 var Module = fx.Module("server",
+	ProvideControllers(),
 	fx.Provide(
-		ProvideControllers,
 		ProvideEcho,
 	),
 	fx.Invoke(RegisterRoutes),
@@ -39,13 +39,13 @@ func ProvideEcho(lc fx.Lifecycle) *echo.Echo {
 	e.Use(middleware.Logger())
 	e.Use(middleware.Recover())
 
-	lc.Append(fx.Hook{
-		OnStart: func(ctx context.Context) error {
-			go e.Start(":8080")
-			return nil
-		},
-		OnStop: func(ctx context.Context) error { return e.Shutdown(ctx) },
-	})
+	// lc.Append(fx.Hook{
+	// 	OnStart: func(ctx context.Context) error {
+	// 		go e.Start(":8080")
+	// 		return nil
+	// 	},
+	// 	OnStop: func(ctx context.Context) error { return e.Shutdown(ctx) },
+	// })
 	return e
 }
 

@@ -25,3 +25,7 @@ func (r *RedisCache) Increment(ctx context.Context, key string) (int64, error) {
 func (r *RedisCache) ExpiresIn(ctx context.Context, key string, expiration time.Duration) (bool, error) {
 	return r.rdb.Expire(ctx, key, expiration).Result()
 }
+
+func (r *RedisCache) ExecuteScript(ctx context.Context, script string, keys []string, args ...interface{}) (any, error) {
+	return r.rdb.Eval(ctx, script, keys, args...).Result()
+}

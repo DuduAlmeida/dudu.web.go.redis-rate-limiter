@@ -17,7 +17,9 @@ type RedisConfig struct {
 }
 
 type RateLimiterConfig struct {
+	GlobalLimit   int64
 	EndpointLimit int64
 	UserLimit     int64
+	IPLimit       int64
 	Window        time.Duration
 }
